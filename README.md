@@ -41,18 +41,39 @@ ImageProcessingStudio/
 │   ├── sharpen.py
 │   ├── edge_detection.py
 │   └── gui.py
+├── dist/
+│   └── ImageProcessingStudio.exe
+├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
 ## How to Run
 
-1. Open the project folder in VS Code.
-2. Activate the virtual environment.
-3. Run the following command from the project root:
+### Using Python
+1. Install Python.
+2. Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the application from the project root:
 
 ```bash
 python src/gui.py
 ```
 
-## Team Members
-To be completed with the team members' names and contributions.
+### Using the Executable
+Run `ImageProcessingStudio.exe` from the `dist` folder.
+
+## Team Members and Contributions
+
+| Team Member | Responsibility |
+
+| Malak | Point Operations |
+| Esraa | Convolution |
+| Wesam | Blur |
+| Nada | Sharpen |
+| Eman | Edge Detection |
+| Alaa | GUI |
