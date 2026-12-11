@@ -72,8 +72,13 @@ Run `ImageProcessingStudio.exe` from the `dist` folder.
 | Team Member | Responsibility |
 
 | Malak | Point Operations |
+
 | Esraa | Convolution |
+
 | Wesam | Blur |
+
 | Nada | Sharpen |
+
 | Eman | Edge Detection |
+
 | Alaa | GUI |
