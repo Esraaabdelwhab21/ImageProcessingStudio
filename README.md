@@ -75,10 +75,10 @@ Run `ImageProcessingStudio.exe` from the `dist` folder.
 
 | Esraa | Convolution |
 
-| Wesam | Blur |
+| Eman | Blur |
 
-| Nada | Sharpen |
+| Alaa | Sharpen |
 
-| Eman | Edge Detection |
+| Wesam | Edge Detection |
 
-| Alaa | GUI |
+| Nada | GUI |
